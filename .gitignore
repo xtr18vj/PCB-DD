@@ -1,0 +1,38 @@
+# Python / Virtual Environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Dataset & Large Artifacts
+dataset/
+results/original/*
+results/annotated/*
+!results/original/.gitkeep
+!results/annotated/.gitkeep
+reports/*.pdf
+
+# Models & Weights
+models/*.pt
+models/*.onnx
+runs/
+.ultralytics/
+
+# Database & Runtime Uploads
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+backend/*.db
+backend/uploads/
+
+# Environment & Secrets
+.env
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

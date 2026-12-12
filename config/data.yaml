@@ -1,0 +1,14 @@
+# PCB-MDD-Curated Dataset Configuration (Verified & Canonical Class Mapping)
+path: V:/PCB DEFECT D/dataset/PCB-MDD-Curated-temp
+train: train/images
+val: val/images
+test: test/images
+
+nc: 6
+names:
+  0: Missing Hole
+  1: Depaneling Damage
+  2: Open Circuit
+  3: Short
+  4: Spur
+  5: Spurious Copper
